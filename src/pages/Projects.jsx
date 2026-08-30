@@ -13,6 +13,14 @@ export default function Projects() {
         },
         {
             id: 2,
+            title: "Hair Salon Website",
+            description: "A modern, responsive website for a luxury hair salon.",
+            link: "https://barbing-salon-demo.vercel.app/",
+            tags: ["Frontend", "HTML/CSS", "JavaScript","React"],
+            image: "/barb.png"
+        },
+        {
+            id: 3,
             title: "We Vote App",
             description: "A secure voting application where individuals can either create an election or vote for their preferred candidate.",
             link: "https://we-vote-theta.vercel.app/",
@@ -20,7 +28,7 @@ export default function Projects() {
             image: "/wevote.png"
         },
         {
-            id: 3,
+            id: 4,
             title: "Fashion Brand Web Concept",
             description: "A simple, highly responsive and visually appealing website for a premium fashion brand (Louis Vuitton inspired).",
             link: "https://louis-vuitton-omega.vercel.app/",
@@ -28,7 +36,7 @@ export default function Projects() {
             image: "/ecomerce.png"
         },
         {
-            id: 4,
+            id: 5,
             title: "Loan Management Website",
             description: "A clean, simple loan offering website designed with user accessibility in mind.",
             link: "https://davieschikelu.github.io/loan-website2/",
