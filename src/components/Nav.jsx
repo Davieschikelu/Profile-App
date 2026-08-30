@@ -61,6 +61,13 @@ export default function Nav() {
                     Projects
                 </Link>
                 <p className="text-2xl"><RxDividerVertical/></p>
+                 <Link 
+                    to="/certificates" 
+                    className="text-sm hover:text-amber-900 transform hover:scale-105 hover:-translate-y-px transition-all duration-200 ease-in-out px-2 py-1"
+                >
+                    Certifications
+                </Link>
+                <p className="text-2xl"><RxDividerVertical/></p>
                 <Link 
                     to="/contact" 
                     className="text-sm hover:text-amber-900 transform hover:scale-105 hover:-translate-y-px transition-all duration-200 ease-in-out px-2 py-1"

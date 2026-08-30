@@ -6,6 +6,7 @@ import Resume from './pages/Resume'
 import Contact from './pages/Contact'
 import Projects from './pages/Projects'
 import Footer from './components/Footer'
+import Certificates from './pages/certificates'
 
 function App() {
   
@@ -19,6 +20,7 @@ function App() {
       <Route path='/' element={<Home/>}/>
        <Route path='/resume' element={<Resume/>}/>
       <Route path='/project' element={<Projects/>}/>
+      <Route path='/certificates' element={<Certificates/>}/>
         <Route path='/contact' element={<Contact/>}/>
      </Routes>
     </div>

@@ -25,7 +25,7 @@ export default function Resume() {
             <div className="flex flex-col md:flex-row md:justify-between mb-8 py-6 md:py-8 border-b border-amber-600">
                 <h2 className="text-2xl md:text-3xl font-semibold mb-4 md:mb-0 md:w-1/3 lg:w-1/4">Education</h2>
                  <div className="flex flex-col sm:flex-row gap-4 md:gap-5 md:w-2/3 lg:w-3/4">
-                    <p className="text-md sm:text-lg text-gray-600 sm:whitespace-nowrap">2022 - Present</p>
+                    <p className="text-md sm:text-lg text-gray-600 sm:whitespace-nowrap">2022 - 2026</p>
                     <div className="flex-grow">
                      <h3 className="font-bold text-lg sm:text-xl mb-1">Babcock University</h3>
                      <p className="text-amber-700 text-md sm:text-lg mb-2">BSc Software Engineering</p>
