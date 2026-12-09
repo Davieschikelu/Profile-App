@@ -51,6 +51,22 @@ export default function Certificates() {
                                 </a>
                             </div>
                         </div>
+                        <div className="group flex flex-col bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden hover:shadow-lg hover:border-amber-700 hover:-translate-y-1 transition-all duration-300">
+                            <div className="p-8 flex flex-col flex-grow">
+                                <h2 className="text-xl font-bold text-gray-900 mb-2">micro1 Interview certificate</h2>
+                                <p className="text-gray-600 mb-4">
+                                    Certification of outstanding performances during micro1s interviews
+                                    </p>
+                                <a
+                                    href="/cert3M.pdf"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="inline-flex items-center gap-2 text-amber-600 hover:text-amber-800 font-medium"
+                                >
+                                    View PDF <FaExternalLinkAlt className="w-4 h-4" />
+                                </a>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
