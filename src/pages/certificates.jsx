@@ -1,8 +1,8 @@
 import { FaGithub, FaExternalLinkAlt } from 'react-icons/fa';
-
+// px-4 sm:px-6 lg:px-8
 export default function Certificates() {
     return (
-        <div className="min-h-screen bg-gray-50 py-12 px-4 sm:px-6 lg:px-8 font-sans">
+        <div className="min-h-screen bg-gray-50 py-12  font-sans">
             <div className="max-w-6xl mx-auto">
                 <header className="mb-16 text-center">
                     <h1 className="text-4xl md:text-5xl font-extrabold text-gray-900 tracking-tight mb-4">
