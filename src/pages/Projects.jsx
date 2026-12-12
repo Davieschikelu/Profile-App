@@ -3,8 +3,16 @@ import { FaGithub, FaExternalLinkAlt } from 'react-icons/fa';
 
 export default function Projects() {
     const projects = [
-        {
+         {
             id: 1,
+            title: "Clip to Plan",
+            description: "A workout planning application where you upload videos and create personalized workout plans.",
+            link: "https://clip-to-plan.vercel.app/",
+            tags: ["HTML/CSS", "JavaScript", "Mobile First", "Responsive Design"],
+            image: "/clip.png"
+        },
+        {
+            id: 2,
             title: "Valentine App",
             description: "A couple application where individuals can create questions or write letters to their spouses.",
             link: "https://valentine-kappa-khaki.vercel.app/",
@@ -12,7 +20,7 @@ export default function Projects() {
             image: "/thrive.png"
         },
         {
-            id: 2,
+            id: 3,
             title: "Hair Salon Website",
             description: "A modern, responsive website for a luxury hair salon.",
             link: "https://barbing-salon-demo.vercel.app/",
@@ -20,7 +28,7 @@ export default function Projects() {
             image: "/barb.png"
         },
         {
-            id: 3,
+            id: 4,
             title: "We Vote App",
             description: "A secure voting application where individuals can either create an election or vote for their preferred candidate.",
             link: "https://we-vote-theta.vercel.app/",
@@ -28,7 +36,7 @@ export default function Projects() {
             image: "/wevote.png"
         },
         {
-            id: 4,
+            id: 5,
             title: "Fashion Brand Web Concept",
             description: "A simple, highly responsive and visually appealing website for a premium fashion brand (Louis Vuitton inspired).",
             link: "https://louis-vuitton-omega.vercel.app/",
@@ -36,7 +44,7 @@ export default function Projects() {
             image: "/ecomerce.png"
         },
         {
-            id: 5,
+            id: 6,
             title: "Loan Management Website",
             description: "A clean, simple loan offering website designed with user accessibility in mind.",
             link: "https://davieschikelu.github.io/loan-website2/",
